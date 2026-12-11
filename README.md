@@ -14,6 +14,19 @@
   <img src="https://img.shields.io/badge/Android-8.0%2B-0E2A47.svg" alt="Android 8.0+">
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/phone-light.png" alt="VibeRelay on a phone, light theme: status flags all Yes, bridge live, chat list" width="240">
+  &nbsp;
+  <img src="docs/screenshots/phone-dark.png" alt="VibeRelay on a phone, dark theme: activity log with SENT, IN, FAILED, NO REPLY and DRY RUN stamps" width="240">
+</p>
+<p align="center">
+  <img src="docs/screenshots/tablet-light.png" alt="VibeRelay on a tablet, light theme: two-column layout with status, bridge, chats and connection" width="720">
+</p>
+<p align="center">
+  <img src="docs/screenshots/tablet-dark.png" alt="VibeRelay on a tablet, dark theme" width="720">
+</p>
+<p align="center"><sub>Android emulator screenshots with made-up demo data. "Viber not installed" is the emulator; on a real device it shows the Viber version.</sub></p>
+
 > **Not affiliated with Viber.** VibeRelay is an independent open-source project. It is not affiliated with, endorsed by or sponsored by Rakuten Viber. "Viber" is a trademark of its owner and is used here only to say which app VibeRelay works with.
 >
 > **Read Viber's terms first.** Viber's [Fair Usage Policy](https://www.viber.com/en/terms/fair-usage-policy/) and [Acceptable Use Policy](https://viber.com/app/uploads/Viber-Acceptable-Use-Policy-EN-June-2026.pdf) restrict automated messaging outside Viber's approved channels. Automating your account may break those terms and could get it limited or banned. Use VibeRelay only on your own account, in chats whose members expect it, and never for bulk or unsolicited messages. You are responsible for how you use it.
@@ -24,10 +37,72 @@
 2. VibeRelay reads it, using Android's notification access, and POSTs it to **your** HTTPS webhook, signed with a shared secret.
 3. If the webhook answers with a reply, VibeRelay posts it in that chat through the notification's own **Reply** action.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    subgraph Phone["Android phone or tablet"]
+        direction TB
+        Viber["Viber app"]
+        subgraph App["VibeRelay app"]
+            direction TB
+            Listener["ViberDumpService<br/>notification listener"]
+            Parser["ViberParser<br/>chat, sender, messages,<br/>Reply action"]
+            Bridge["Bridge<br/>ticked chats · own-message guard<br/>duplicates · age · rate limits"]
+            Client["WebhookClient<br/>HMAC-SHA256 signed POST"]
+            Sender["ReplySender<br/>RemoteInput reply"]
+            UI["MainActivity<br/>status · chats · activity log"]
+            Store[("ChatRegistry · LogStore<br/>ServerHealth · Prefs")]
+            Keep["KeepAliveService<br/>foreground service + boot"]
+        end
+    end
+    subgraph Yours["Your side"]
+        Tunnel["HTTPS tunnel<br/>(optional, e.g. Cloudflare)"]
+        Server["Webhook<br/>server/server.mjs or your own"]
+        Logic{{"decideReply()<br/>fixed text, LLM, rules…"}}
+    end
+
+    Viber -- "new message notification" --> Listener
+    Listener --> Parser --> Bridge
+    Bridge -- "forward" --> Client
+    Client -- "POST /viber" --> Tunnel --> Server --> Logic
+    Logic -. "200 {reply} or 204" .-> Client
+    Client -. "reply text" .-> Bridge
+    Bridge -- "post (unless dry run)" --> Sender
+    Sender -- "fires the notification's Reply action" --> Viber
+    Bridge <--> Store
+    UI <--> Store
+    Keep -. "keeps the process alive" .-> Listener
 ```
-Viber notification ─► VibeRelay (notification listener) ──HTTPS──► your webhook (e.g. server/server.mjs)
-                                                 ◄── {"reply": "Thanks for your message!"} ──┘
-Viber's Reply action ◄── VibeRelay
+
+One message, end to end:
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant V as Viber
+    participant L as Listener + Parser
+    participant B as Bridge
+    participant W as Your webhook
+    V->>L: Notification (MessagingStyle)
+    L->>B: chat ID, sender, new messages, Reply action
+    alt not ticked, from you, duplicate, too old or over the rate limit
+        B-->>B: log SKIPPED, stop
+    else passes every guard
+        B->>W: signed POST /viber (JSON)
+        alt 200 {"reply": "..."}
+            W-->>B: reply text
+            alt Dry run on
+                B-->>B: log DRY RUN
+            else Live
+                B->>V: send reply through the Reply action
+                B-->>B: log SENT
+            end
+        else 204
+            W-->>B: nothing
+            B-->>B: log NO REPLY
+        end
+    end
 ```
 
 - It needs no Viber bot account and no official API, and works in 1:1 chats and groups.
