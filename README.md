@@ -40,40 +40,24 @@
 ## Architecture
 
 ```mermaid
-flowchart LR
-    subgraph Phone["Android phone or tablet"]
-        direction TB
-        Viber["Viber app"]
-        subgraph App["VibeRelay app"]
-            direction TB
-            Listener["ViberDumpService<br/>notification listener"]
-            Parser["ViberParser<br/>chat, sender, messages,<br/>Reply action"]
-            Bridge["Bridge<br/>ticked chats · own-message guard<br/>duplicates · age · rate limits"]
-            Client["WebhookClient<br/>HMAC-SHA256 signed POST"]
-            Sender["ReplySender<br/>RemoteInput reply"]
-            UI["MainActivity<br/>status · chats · activity log"]
-            Store[("ChatRegistry · LogStore<br/>ServerHealth · Prefs")]
-            Keep["KeepAliveService<br/>foreground service + boot"]
-        end
+flowchart TB
+    Viber(["Viber app"])
+    subgraph App["VibeRelay app (Android)"]
+        Listener["ViberDumpService<br/>notification listener"] --> Parser["ViberParser<br/>chat · sender · messages<br/>Reply action"]
+        Parser --> Bridge["Bridge<br/>ticked chats · loop guard<br/>duplicates · age · rate limits"]
+        Bridge --> Client["WebhookClient<br/>HMAC-SHA256 signed POST"]
+        Bridge --> Sender["ReplySender<br/>RemoteInput reply"]
     end
     subgraph Yours["Your side"]
-        Tunnel["HTTPS tunnel<br/>(optional, e.g. Cloudflare)"]
-        Server["Webhook<br/>server/server.mjs or your own"]
-        Logic{{"decideReply()<br/>fixed text, LLM, rules…"}}
+        Tunnel["HTTPS tunnel<br/>optional, e.g. Cloudflare"] --> Server["Webhook<br/>server/server.mjs or your own"] --> Logic{{"decideReply()<br/>fixed text · LLM · rules"}}
     end
-
-    Viber -- "new message notification" --> Listener
-    Listener --> Parser --> Bridge
-    Bridge -- "forward" --> Client
-    Client -- "POST /viber" --> Tunnel --> Server --> Logic
-    Logic -. "200 {reply} or 204" .-> Client
-    Client -. "reply text" .-> Bridge
-    Bridge -- "post (unless dry run)" --> Sender
-    Sender -- "fires the notification's Reply action" --> Viber
-    Bridge <--> Store
-    UI <--> Store
-    Keep -. "keeps the process alive" .-> Listener
+    Viber -- "1 · new message notification" --> Listener
+    Client -- "2 · POST /viber" --> Tunnel
+    Logic -. "3 · 200 {reply} or 204" .-> Client
+    Sender -- "4 · fires the Reply action<br/>(unless dry run)" --> Viber
 ```
+
+Also in the app: `MainActivity` (the screen: status, chats, activity log), `ChatRegistry`, `LogStore` and `ServerHealth` (what it stores on the device), and `KeepAliveService` (a foreground service, restarted on boot, so the OS doesn't freeze the listener).
 
 One message, end to end:
 
