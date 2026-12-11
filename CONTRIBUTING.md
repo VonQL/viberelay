@@ -24,6 +24,20 @@ Thanks for helping. Bug reports, device reports and pull requests are all welcom
 
 - To test on a device, see the Quick start in the [README](README.md). Use a test Viber account or chats whose members know you're testing, and keep **Dry run** on until you trust the change.
 
+## Screenshots and demo data
+
+Debug builds include `DemoSeeder` (in `app/src/debug/`, never in release builds), which fills the app with invented chats and log lines so screenshots never show real messages:
+
+```bash
+adb shell am force-stop dev.viberbridge.logger
+adb shell am broadcast -n dev.viberbridge.logger/.DemoSeeder      # add --ez dry_run true for the DRY RUN look
+adb shell am start -n dev.viberbridge.logger/.MainActivity
+adb shell cmd uimode night yes                                     # dark theme; "no" for light
+adb exec-out screencap -p > screen.png
+```
+
+On an emulator, grant notification access first with `adb shell cmd notification allow_listener dev.viberbridge.logger/dev.viberbridge.logger.ViberDumpService`. The README images in `docs/screenshots/` came from a Pixel 8 and a Pixel Tablet emulator (Android 15).
+
 ## Pull requests
 
 - Keep each PR focused on one change, and describe what you tested on which device and Android version.
