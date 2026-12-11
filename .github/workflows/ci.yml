@@ -22,7 +22,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: gradle/actions/setup-gradle@v4 # also validates the Gradle wrapper
+      - uses: gradle/actions/setup-gradle@v6 # also validates the Gradle wrapper
       - name: Build debug APK and run lint
         run: ./gradlew assembleDebug lintDebug --stacktrace
       - name: Upload lint report
