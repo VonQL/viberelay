@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T12:48:27+00:00",
+  "title": "Design System: VibeRelay",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Signal Navy",
+        "canonical": "oklch(28.0% 0.063 252)",
+        "tonalRamp": [
+          "#020C19",
+          "#0A2642",
+          "#2A4460",
+          "#4C637E",
+          "#6F859D",
+          "#94A7BD",
+          "#BBCBDE",
+          "#E7EFF9"
+        ]
+      },
+      "shell-dark": {
+        "role": "primary",
+        "displayName": "Night Shell",
+        "canonical": "oklch(23.6% 0.050 253)",
+        "tonalRamp": [
+          "#040C16",
+          "#13263C",
+          "#314459",
+          "#526377",
+          "#748496",
+          "#99A7B7",
+          "#BFCAD8",
+          "#EAEFF6"
+        ]
+      },
+      "on-shell": {
+        "role": "neutral",
+        "displayName": "Shell White",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "on-shell-muted": {
+        "role": "neutral",
+        "displayName": "Shell White 85%",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "heading-dark": {
+        "role": "primary",
+        "displayName": "Mist Heading",
+        "canonical": "oklch(90.0% 0.034 254)",
+        "tonalRamp": [
+          "#090B0E",
+          "#20262C",
+          "#3B434C",
+          "#59626E",
+          "#788492",
+          "#99A6B7",
+          "#BBCBDE",
+          "#E6F0FC"
+        ]
+      },
+      "action-dark": {
+        "role": "primary",
+        "displayName": "Pale Signal Blue",
+        "canonical": "oklch(84.1% 0.041 254)",
+        "tonalRamp": [
+          "#090B0F",
+          "#1E262F",
+          "#39434F",
+          "#566271",
+          "#758496",
+          "#96A7BC",
+          "#B7CBE4",
+          "#E5F0FE"
+        ]
+      },
+      "on-action": {
+        "role": "neutral",
+        "displayName": "On Action",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "on-action-dark": {
+        "role": "primary",
+        "displayName": "On Action (dark)",
+        "canonical": "oklch(23.6% 0.050 253)",
+        "tonalRamp": [
+          "#040C16",
+          "#13263C",
+          "#314459",
+          "#526377",
+          "#748496",
+          "#99A7B7",
+          "#BFCAD8",
+          "#EAEFF6"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Warm Deck",
+        "canonical": "oklch(95.9% 0.010 87)",
+        "tonalRamp": [
+          "#0C0B08",
+          "#272520",
+          "#44423C",
+          "#63615B",
+          "#85827C",
+          "#A8A59E",
+          "#CCC9C2",
+          "#F0EEEA"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Warm Deck (dark)",
+        "canonical": "oklch(19.7% 0.028 254)",
+        "tonalRamp": [
+          "#070C12",
+          "#1C2632",
+          "#39434F",
+          "#59626D",
+          "#7B838D",
+          "#9FA6AF",
+          "#C4CAD1",
+          "#ECEFF2"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "card-dark": {
+        "role": "neutral",
+        "displayName": "Card White (dark)",
+        "canonical": "oklch(24.8% 0.038 254)",
+        "tonalRamp": [
+          "#060C14",
+          "#182637",
+          "#364354",
+          "#566272",
+          "#788492",
+          "#9CA6B3",
+          "#C1CAD5",
+          "#EBEFF4"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Hairline Sand",
+        "canonical": "oklch(90.2% 0.016 86)",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#262521",
+          "#44423D",
+          "#64615B",
+          "#85827B",
+          "#A9A59C",
+          "#CDC9BF",
+          "#F1EEE8"
+        ]
+      },
+      "border-dark": {
+        "role": "neutral",
+        "displayName": "Hairline Sand (dark)",
+        "canonical": "oklch(33.0% 0.052 258)",
+        "tonalRamp": [
+          "#050B16",
+          "#15253D",
+          "#31435C",
+          "#51627B",
+          "#74849A",
+          "#98A6BB",
+          "#BECADC",
+          "#E9EFF8"
+        ]
+      },
+      "divider": {
+        "role": "neutral",
+        "displayName": "Divider Linen",
+        "canonical": "oklch(93.5% 0.014 85)",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#262522",
+          "#44423E",
+          "#63615C",
+          "#85827C",
+          "#A8A59D",
+          "#CDC9C0",
+          "#F1EEE8"
+        ]
+      },
+      "divider-dark": {
+        "role": "neutral",
+        "displayName": "Divider Linen (dark)",
+        "canonical": "oklch(29.4% 0.044 256)",
+        "tonalRamp": [
+          "#050B15",
+          "#16263A",
+          "#334358",
+          "#546276",
+          "#768496",
+          "#9AA6B6",
+          "#C0CAD8",
+          "#EAEFF6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(22.6% 0.000 90)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "oklch(93.2% 0.013 87)",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#262522",
+          "#43423E",
+          "#63615C",
+          "#85827C",
+          "#A8A59E",
+          "#CCC9C1",
+          "#F1EEE9"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Driftwood",
+        "canonical": "oklch(44.7% 0.010 85)",
+        "tonalRamp": [
+          "#0C0B09",
+          "#272520",
+          "#44423C",
+          "#64615B",
+          "#85827C",
+          "#A7A5A0",
+          "#CBC9C4",
+          "#EFEEEC"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Driftwood (dark)",
+        "canonical": "oklch(73.3% 0.015 85)",
+        "tonalRamp": [
+          "#0C0B09",
+          "#272520",
+          "#45423C",
+          "#64615A",
+          "#868279",
+          "#A9A49B",
+          "#CDC9BF",
+          "#F1EEE9"
+        ]
+      },
+      "flag-blue": {
+        "role": "secondary",
+        "displayName": "Flag Blue",
+        "canonical": "oklch(43.8% 0.137 260)",
+        "tonalRamp": [
+          "#000924",
+          "#001F5C",
+          "#123E85",
+          "#325FAA",
+          "#5882C8",
+          "#7FA6E5",
+          "#A8CBFF",
+          "#DEF0FF"
+        ]
+      },
+      "flag-red": {
+        "role": "secondary",
+        "displayName": "Flag Red",
+        "canonical": "oklch(57.1% 0.209 21)",
+        "tonalRamp": [
+          "#230000",
+          "#5A0000",
+          "#860013",
+          "#B60A2C",
+          "#E23B4A",
+          "#FF6E72",
+          "#FF9C9B",
+          "#FFD9D7"
+        ]
+      },
+      "flag-yellow": {
+        "role": "secondary",
+        "displayName": "Signal Yellow",
+        "canonical": "oklch(81.1% 0.166 85)",
+        "tonalRamp": [
+          "#130900",
+          "#372000",
+          "#5A3C00",
+          "#805A00",
+          "#A77A00",
+          "#D09C00",
+          "#F9BF2A",
+          "#FFEBAB"
+        ]
+      },
+      "error": {
+        "role": "tertiary",
+        "displayName": "Fault Red",
+        "canonical": "oklch(52.7% 0.195 21)",
+        "tonalRamp": [
+          "#230000",
+          "#590000",
+          "#850014",
+          "#B4132D",
+          "#D94850",
+          "#F97678",
+          "#FFA2A1",
+          "#FFDCD9"
+        ]
+      },
+      "error-dark": {
+        "role": "tertiary",
+        "displayName": "Fault Red (dark)",
+        "canonical": "oklch(73.7% 0.162 16)",
+        "tonalRamp": [
+          "#1A0305",
+          "#480815",
+          "#71232D",
+          "#9C3D48",
+          "#C95964",
+          "#F87682",
+          "#FF9FA8",
+          "#FFDADC"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Relay Green",
+        "canonical": "oklch(51.2% 0.129 149)",
+        "tonalRamp": [
+          "#001101",
+          "#003103",
+          "#00511C",
+          "#1A7436",
+          "#49965A",
+          "#75B781",
+          "#9FDAA9",
+          "#DAF8DE"
+        ]
+      },
+      "success-dark": {
+        "role": "tertiary",
+        "displayName": "Relay Green (dark)",
+        "canonical": "oklch(79.8% 0.130 156)",
+        "tonalRamp": [
+          "#010F06",
+          "#002E17",
+          "#124E2F",
+          "#2B714A",
+          "#439567",
+          "#5DBC85",
+          "#7FE2A7",
+          "#CBFDDC"
+        ]
+      },
+      "caution": {
+        "role": "tertiary",
+        "displayName": "Caution Amber",
+        "canonical": "oklch(50.8% 0.108 73)",
+        "tonalRamp": [
+          "#160700",
+          "#3C1C00",
+          "#603800",
+          "#855600",
+          "#A67939",
+          "#C69D66",
+          "#E8C292",
+          "#FFEBD2"
+        ]
+      },
+      "caution-dark": {
+        "role": "tertiary",
+        "displayName": "Caution Amber (dark)",
+        "canonical": "oklch(84.5% 0.150 90)",
+        "tonalRamp": [
+          "#110A00",
+          "#322200",
+          "#543F00",
+          "#785E00",
+          "#9E7E15",
+          "#C5A02C",
+          "#EFC442",
+          "#FFEDB0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "App name on the shell bar; the Bridge card's state sentence."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Status, switch and chat row titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Answers, notes, log messages; field labels at 500."
+      },
+      "input": {
+        "displayName": "Input",
+        "purpose": "Text inside fields."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Helpers, footer, chat metadata, tabular log times."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Sentence-case action labels, never all caps."
+      },
+      "label": {
+        "displayName": "Card Label",
+        "purpose": "Uppercase tracked card titles, accessibility headings."
+      },
+      "badge": {
+        "displayName": "Badge",
+        "purpose": "LIVE / DRY RUN / OFF mode badge."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Outlined outcome stamps in the activity log."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ripple",
+        "value": "platform RippleDrawable, label colour at 20% (rows at 9-13% black), clipped to the control radius",
+        "purpose": "The only press feedback; buttons have no elevation animation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "0dp"
+      },
+      {
+        "name": "wide",
+        "value": "720dp"
+      },
+      {
+        "name": "content-max",
+        "value": "1240dp"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Filled Button",
+      "kind": "button",
+      "refersTo": "button-filled",
+      "description": "First action in a row: navy fill, white sentence-case label.",
+      "html": "<button class=\"ds-btn-filled\">Test webhook</button>",
+      "css": ".ds-btn-filled{font-family:Roboto,system-ui,sans-serif;font-size:15px;font-weight:500;background:#0E2A47;color:#fff;border:none;border-radius:8px;min-height:48px;min-width:64px;padding:0 20px;cursor:pointer;transition:background .15s}.ds-btn-filled:hover{background:#2A4460}.ds-btn-filled:active{background:#0A2642}.ds-btn-filled:focus-visible{outline:2px solid #0E2A47;outline-offset:2px}"
+    },
+    {
+      "name": "Outlined Button",
+      "kind": "button",
+      "refersTo": "button-outlined",
+      "description": "Second action in a row: 1.5dp navy stroke, navy label.",
+      "html": "<button class=\"ds-btn-outlined\">App info</button>",
+      "css": ".ds-btn-outlined{font-family:Roboto,system-ui,sans-serif;font-size:15px;font-weight:500;background:transparent;color:#0E2A47;border:1.5px solid #0E2A47;border-radius:8px;min-height:48px;min-width:64px;padding:0 20px;cursor:pointer;transition:background .15s}.ds-btn-outlined:hover{background:rgba(14,42,71,.08)}.ds-btn-outlined:active{background:rgba(14,42,71,.2)}.ds-btn-outlined:focus-visible{outline:2px solid #0E2A47;outline-offset:2px}"
+    },
+    {
+      "name": "Text and Danger Buttons",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Header actions: navy Share, fault-red Clear, isolated by 24dp.",
+      "html": "<div class=\"ds-txt-row\"><button class=\"ds-btn-text\">Share</button><button class=\"ds-btn-text ds-btn-danger\">Clear</button></div>",
+      "css": ".ds-txt-row{display:flex;gap:24px}.ds-btn-text{font-family:Roboto,system-ui,sans-serif;font-size:15px;font-weight:500;background:transparent;color:#0E2A47;border:none;border-radius:8px;min-height:48px;min-width:64px;padding:0 12px;cursor:pointer}.ds-btn-text:hover{background:rgba(14,42,71,.08)}.ds-btn-text:focus-visible{outline:2px solid #0E2A47;outline-offset:2px}.ds-btn-danger{color:#C21F35}.ds-btn-danger:hover{background:rgba(194,31,53,.08)}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Labelled text field with helper; stroke thickens to 2dp navy on focus.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Webhook URL</span><input class=\"ds-field-input\" placeholder=\"https://example.trycloudflare.com/viber\"><span class=\"ds-field-help\">Must start with https://.</span></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;font-family:Roboto,system-ui,sans-serif;max-width:420px}.ds-field-label{font-size:14px;font-weight:500;color:#1C1C1C;margin-bottom:6px}.ds-field-input{font:inherit;font-size:16px;color:#1C1C1C;background:#fff;border:1.5px solid #E3DED3;border-radius:8px;min-height:52px;padding:12px 14px;box-sizing:border-box}.ds-field-input::placeholder{color:#57544E}.ds-field-input:focus,.ds-field-input:focus-visible{outline:none;border:2px solid #0E2A47;padding:11.5px 13.5px}.ds-field-help{font-size:13px;color:#57544E;margin-top:4px}"
+    },
+    {
+      "name": "Shell Bar with Mode Badge",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "Navy bar: mark, name, tagline, and the LIVE / DRY RUN / OFF badge.",
+      "html": "<div class=\"ds-bar\"><svg width=\"22\" height=\"32\" viewBox=\"0 0 46 66\" aria-hidden=\"true\"><g transform=\"translate(-34 -18)\"><rect x=\"38\" y=\"26\" width=\"5\" height=\"56\" fill=\"#fff\"/><circle cx=\"40.5\" cy=\"20.5\" r=\"4\" fill=\"#fff\"/><path d=\"M43 28 L80 40 L43 52 Z\" fill=\"#F2B705\"/><path d=\"M43 55 L68 63.5 L43 72 Z\" fill=\"#D7263D\"/></g></svg><div class=\"ds-bar-names\"><div class=\"ds-bar-name\">VibeRelay</div><div class=\"ds-bar-tag\">Auto-reply for chat notifications</div></div><span class=\"ds-badge ds-badge-dry\">DRY RUN</span><span class=\"ds-badge ds-badge-live\">LIVE</span><span class=\"ds-badge ds-badge-off\">OFF</span></div>",
+      "css": ".ds-bar{display:flex;align-items:center;gap:14px;background:#0E2A47;min-height:64px;padding:0 24px;font-family:Roboto,system-ui,sans-serif;}.ds-bar-names{flex:1}.ds-bar-name{font-size:20px;font-weight:500;color:#fff}.ds-bar-tag{font-size:13px;color:rgba(255,255,255,.85)}.ds-badge{font-size:15px;font-weight:700;letter-spacing:.08em;padding:9px 16px;border-radius:6px;border:1.5px solid transparent}.ds-badge-live{background:#D7263D;color:#fff}.ds-badge-dry{background:#F2B705;color:#0E2A47}.ds-badge-off{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White card, 12dp corners, hairline border, no shadow; header square plus uppercase title.",
+      "html": "<section class=\"ds-card\"><div class=\"ds-card-head\"><span class=\"ds-card-sq\"></span><h3 class=\"ds-card-title\">Chats</h3></div><p class=\"ds-card-note\">Only ticked chats are sent to your server.</p></section>",
+      "css": ".ds-card{background:#fff;border:1px solid #E3DED3;border-radius:12px;padding:18px 20px 20px;font-family:Roboto,system-ui,sans-serif;max-width:420px}.ds-card-head{display:flex;align-items:center;gap:10px;min-height:24px;margin-bottom:14px}.ds-card-sq{width:10px;height:10px;background:#1F4E9C}.ds-card-title{margin:0;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#0E2A47}.ds-card-note{margin:0;font-size:14px;line-height:1.15;color:#57544E}"
+    },
+    {
+      "name": "Status Hoist",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Signature: flags C (yes), N (no) and dashed (not checked) joined by a halyard, each with a Yes/No sentence.",
+      "html": "<div class=\"ds-hoist\"><div class=\"ds-hrow\"><svg class=\"ds-flag\" width=\"62\" height=\"44\" viewBox=\"0 0 62 44\" aria-label=\"Yes\"><rect x=\"2\" y=\"4\" width=\"2\" height=\"40\" fill=\"#0E2A47\"/><rect x=\"3\" y=\"7\" width=\"5\" height=\"2\" fill=\"#0E2A47\"/><rect x=\"3\" y=\"35\" width=\"5\" height=\"2\" fill=\"#0E2A47\"/><rect x=\"8\" y=\"4\" width=\"52\" height=\"7.2\" fill=\"#1F4E9C\"/><rect x=\"8\" y=\"11.2\" width=\"52\" height=\"7.2\" fill=\"#fff\"/><rect x=\"8\" y=\"18.4\" width=\"52\" height=\"7.2\" fill=\"#D7263D\"/><rect x=\"8\" y=\"25.6\" width=\"52\" height=\"7.2\" fill=\"#fff\"/><rect x=\"8\" y=\"32.8\" width=\"52\" height=\"7.2\" fill=\"#1F4E9C\"/><rect x=\"8.5\" y=\"4.5\" width=\"51\" height=\"35\" fill=\"none\" stroke=\"#E3DED3\"/></svg><div><div class=\"ds-htitle\">Listener</div><div class=\"ds-hans\">Yes · connected and listening</div></div></div><div class=\"ds-hrow\"><svg class=\"ds-flag\" width=\"62\" height=\"44\" viewBox=\"0 0 62 44\" aria-label=\"No\"><rect x=\"2\" y=\"0\" width=\"2\" height=\"44\" fill=\"#0E2A47\"/><rect x=\"3\" y=\"7\" width=\"5\" height=\"2\" fill=\"#0E2A47\"/><rect x=\"3\" y=\"35\" width=\"5\" height=\"2\" fill=\"#0E2A47\"/><rect x=\"8\" y=\"4\" width=\"52\" height=\"36\" fill=\"#fff\"/><g fill=\"#1F4E9C\"><rect x=\"8\" y=\"4\" width=\"13\" height=\"9\"/><rect x=\"34\" y=\"4\" width=\"13\" height=\"9\"/><rect x=\"21\" y=\"13\" width=\"13\" height=\"9\"/><rect x=\"47\" y=\"13\" width=\"13\" height=\"9\"/><rect x=\"8\" y=\"22\" width=\"13\" height=\"9\"/><rect x=\"34\" y=\"22\" width=\"13\" height=\"9\"/><rect x=\"21\" y=\"31\" width=\"13\" height=\"9\"/><rect x=\"47\" y=\"31\" width=\"13\" height=\"9\"/></g><rect x=\"8.5\" y=\"4.5\" width=\"51\" height=\"35\" fill=\"none\" stroke=\"#E3DED3\"/></svg><div><div class=\"ds-htitle\">Server</div><div class=\"ds-hans\">No · the last call failed</div><button class=\"ds-hfix\">Test webhook</button></div></div><div class=\"ds-hrow\"><svg class=\"ds-flag\" width=\"62\" height=\"44\" viewBox=\"0 0 62 44\" aria-label=\"Not checked yet\"><rect x=\"2\" y=\"0\" width=\"2\" height=\"40\" fill=\"#0E2A47\"/><rect x=\"3\" y=\"7\" width=\"5\" height=\"2\" fill=\"#0E2A47\"/><rect x=\"3\" y=\"35\" width=\"5\" height=\"2\" fill=\"#0E2A47\"/><rect x=\"8.75\" y=\"4.75\" width=\"50.5\" height=\"34.5\" fill=\"#fff\" stroke=\"#57544E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/></svg><div><div class=\"ds-htitle\">Notification access</div><div class=\"ds-hans\">Not checked yet</div></div></div></div>",
+      "css": ".ds-hoist{font-family:Roboto,system-ui,sans-serif;background:#fff;padding:12px 20px;max-width:420px}.ds-hrow{display:flex;gap:14px;align-items:stretch}.ds-hrow>div{padding:4px 0 16px}.ds-flag{flex:none}.ds-htitle{font-size:16px;font-weight:500;color:#1C1C1C}.ds-hans{font-size:14px;color:#57544E}.ds-hfix{margin-top:8px;font-family:Roboto,system-ui,sans-serif;font-size:15px;font-weight:500;background:#0E2A47;color:#fff;border:none;border-radius:8px;min-height:48px;padding:0 20px;cursor:pointer}.ds-hfix:hover{background:#2A4460}.ds-hfix:focus-visible{outline:2px solid #0E2A47;outline-offset:2px}"
+    },
+    {
+      "name": "Activity Stamp Row",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Signature: tabular time, outlined outcome stamp, message, latency bar sized by round trip.",
+      "html": "<div class=\"ds-log\"><div class=\"ds-lrow\"><span class=\"ds-ltime\">14:02:31</span><span class=\"ds-lstamp-col\"><span class=\"ds-stamp\" style=\"color:#1F7A3A\">SENT</span></span><span class=\"ds-lmsg\">Family → replied in 412 ms</span><span class=\"ds-lbar\"><i style=\"width:20.6%\"></i></span></div><div class=\"ds-lrow\"><span class=\"ds-ltime\">14:01:07</span><span class=\"ds-lstamp-col\"><span class=\"ds-stamp\" style=\"color:#8A5A00\">DRY RUN</span></span><span class=\"ds-lmsg\">Work group: reply logged, not posted</span><span class=\"ds-lbar\"><i style=\"width:14%\"></i></span></div><div class=\"ds-lrow\"><span class=\"ds-ltime\">13:58:44</span><span class=\"ds-lstamp-col\"><span class=\"ds-stamp\" style=\"color:#C21F35\">FAILED</span></span><span class=\"ds-lmsg\">Webhook timed out</span><span class=\"ds-lbar ds-lbar-err\"><i style=\"width:100%\"></i></span></div></div>",
+      "css": ".ds-log{font-family:Roboto,system-ui,sans-serif;background:#fff;padding:0 20px;max-width:640px}.ds-lrow{display:flex;align-items:flex-start;padding:10px 0;border-top:1px solid #EEE9DF;cursor:pointer}.ds-lrow:first-child{border-top:none}.ds-lrow:hover{background:rgba(0,0,0,.04)}.ds-ltime{width:64px;flex:none;font-size:13px;color:#57544E;font-variant-numeric:tabular-nums;padding-top:2px}.ds-lstamp-col{width:92px;flex:none}.ds-stamp{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;border:1.5px solid currentColor;border-radius:4px;padding:2px 6px}.ds-lmsg{flex:1;font-size:14px;line-height:1.1;color:#1C1C1C}.ds-lbar{width:96px;height:20px;margin-left:16px;flex:none;display:flex;align-items:center}.ds-lbar i{display:block;height:6px;min-width:4px;border-radius:3px;background:#0E2A47}.ds-lbar-err i{background:#C21F35}"
+    },
+    {
+      "name": "Switch Row",
+      "kind": "custom",
+      "refersTo": "switch-row",
+      "description": "Title, muted subtitle and a navy switch; the whole row toggles.",
+      "html": "<label class=\"ds-srow\"><span class=\"ds-slabels\"><span class=\"ds-stitle\">Dry run</span><span class=\"ds-ssub\">Call the server and log its reply, but don't post it in Viber</span></span><input type=\"checkbox\" class=\"ds-switch\" checked></label>",
+      "css": ".ds-srow{display:flex;align-items:center;gap:16px;min-height:64px;padding:8px 0;font-family:Roboto,system-ui,sans-serif;max-width:420px;cursor:pointer;border-radius:8px}.ds-srow:hover{background:rgba(0,0,0,.04)}.ds-slabels{flex:1;display:flex;flex-direction:column}.ds-stitle{font-size:16px;font-weight:500;color:#1C1C1C}.ds-ssub{font-size:14px;color:#57544E}.ds-switch{appearance:none;width:44px;height:24px;border-radius:12px;background:#57544E;position:relative;cursor:pointer;transition:background .15s}.ds-switch::after{content:'';position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}.ds-switch:checked{background:#0E2A47}.ds-switch:checked::after{left:23px}.ds-switch:focus-visible{outline:2px solid #0E2A47;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Signal Hoist",
+    "overview": "VibeRelay reports its state the way a ship does: a navy shell, a warm deck of white cards, and a short hoist of code flags that can be read from across the room. Flag C (blue, white, red stripes) means yes. Flag N (blue and white checks) means no. A dashed empty flag means the check has not run. Everything else on screen is quiet so the flags, the mode badge and the stamped outcomes carry the meaning.\n\nThe system is flat and plain on purpose. Cards are white with a hairline border on a warm off-white ground; there are no shadows. The UI speaks in the device's own system sans (Roboto on stock Android, MiSans on HyperOS), because this world speaks through flags rather than lettering. Bunting colours are rationed: they appear only where they signal something. Everything you can press is navy.\n\nDensity is calm and tablet-first. On a wide screen, a fixed left column holds the status hoist and the Bridge controls; the right column holds chats, connection and activity. On a phone it all stacks to one column in the same order of importance.",
+    "keyCharacteristics": [
+      "Navy shell bar with the mast-and-pennants mark, the name and a mode badge (LIVE red, DRY RUN yellow, OFF outlined).",
+      "Three status rows joined by a halyard line into one hoist of flags.",
+      "White cards, 12dp corners, 1dp warm hairline border, no shadows.",
+      "Each card header carries a 10dp square in its own hue beside an uppercase tracked title.",
+      "Outcomes are outlined stamps (SENT, SKIPPED, DRY RUN, FAILED, INFO) with tabular times and, on tablets, a latency bar whose length is the round trip.",
+      "System sans throughout; tabular figures for times and counts.",
+      "Full light and dark themes; the dark ground is derived from the navy shell."
+    ],
+    "rules": [
+      {
+        "name": "The Meaning-Only Bunting Rule",
+        "body": "Flag blue, flag red and signal yellow appear only where they signal: inside flags, on the mode badge, in card header squares and in the mark. They never colour a button, a link or a switch.",
+        "section": "colors"
+      },
+      {
+        "name": "The Navy Hand Rule",
+        "body": "Everything the user can press is Signal Navy in light mode and Pale Signal Blue in dark mode. One interactive colour, no exceptions except the red Clear action.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never-Colour-Alone Rule",
+        "body": "Every flag is paired with a \"Yes ·\" or \"No ·\" sentence, every badge and stamp carries a word, and every latency bar carries a millisecond content description. Colour reinforces; text states.",
+        "section": "colors"
+      },
+      {
+        "name": "The Native Voice Rule",
+        "body": "Use the platform's system sans at every size. Do not theme a brand face; this world speaks through flags.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Clock Rule",
+        "body": "Times, counts and latencies line up: use tabular figures wherever digits stack in a column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Isolation Rule",
+        "body": "A control that posts as the user or destroys data stands apart by space, not by decoration: Dry run sits 20dp below a divider away from Bridge on, and Clear sits 24dp from Share.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Deck Rule",
+        "body": "Cards sit on the ground with a hairline border and no shadow. If something needs to stand out, give it meaning (a flag, a stamp, a badge), not elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pair every flag with a \"Yes ·\" or \"No ·\" sentence and put the fix directly under a \"No\".",
+      "Do use Signal Navy (light) or Pale Signal Blue (dark) for every interactive control.",
+      "Do keep bunting colours (flag blue, flag red, signal yellow) to flags, the mode badge, header squares and the mark.",
+      "Do give each card a 10dp header square and an uppercase tracked 13sp title, or, for the Bridge card, its state sentence.",
+      "Do use outlined stamps with a word for every outcome, and tabular figures for times and latencies.",
+      "Do separate risky controls (going live, clearing data) by space and confirm them in a dialog.",
+      "Do keep touch targets at 48dp or more and the layout flat with 1dp hairline borders."
+    ],
+    "donts": [
+      "Don't use flag blue, flag red or signal yellow on buttons, links or switches.",
+      "Don't add shadows or elevation to cards, buttons or badges.",
+      "Don't theme a brand or display typeface; use the system sans.",
+      "Don't show a state by colour alone.",
+      "Don't use purple or violet, a speech bubble with a phone handset, or anything resembling Viber's brand.",
+      "Don't report errors in toasts; use the card's inline note."
+    ]
+  }
+}

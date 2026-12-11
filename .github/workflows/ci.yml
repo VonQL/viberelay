@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    name: Build and lint the app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4 # also validates the Gradle wrapper
+      - name: Build debug APK and run lint
+        run: ./gradlew assembleDebug lintDebug --stacktrace
+      - name: Upload lint report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lint-report
+          path: app/build/reports/lint-results-debug.html
+          if-no-files-found: ignore
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+
+  server:
+    name: Check the example server
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax check
+        run: node --check server/server.mjs
+      - name: Smoke test (signed request gets a reply, unsigned is refused)
+        env:
+          PORT: 8799
+          BRIDGE_SECRET: ci-secret
+        run: |
+          node server/server.mjs & sleep 1
+          body='{"event_id":"x","test":true,"chat":{"id":"c","name":"CI","is_group":false},"sender":"CI","message":"ping","new_messages":[]}'
+          ts=$(date +%s000)
+          sig=$(printf '%s.%s' "$ts" "$body" | openssl dgst -sha256 -hmac "$BRIDGE_SECRET" -hex | sed 's/^.* //')
+          curl -fsS http://localhost:8799/health
+          curl -fsS -H 'Content-Type: application/json' -H "X-Bridge-Timestamp: $ts" -H "X-Bridge-Signature: sha256=$sig" -d "$body" http://localhost:8799/viber | grep -q '"reply"'
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json' -d "$body" http://localhost:8799/viber)
+          test "$code" = 401

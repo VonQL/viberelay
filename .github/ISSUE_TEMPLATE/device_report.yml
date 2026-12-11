@@ -1,0 +1,34 @@
+name: Device report
+description: Tell us whether VibeRelay works on your device.
+labels: [device-report]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS skin
+      placeholder: "Samsung Galaxy Tab S9, One UI 6"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Android, Viber and VibeRelay versions
+      placeholder: "Android 14, Viber 29.8, VibeRelay 1.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Works (1:1 and groups)
+        - Works in 1:1 only
+        - Messages arrive late
+        - Replies are not posted
+        - Does not work
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Battery or autostart settings you needed, and anything else

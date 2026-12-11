@@ -1,0 +1,41 @@
+name: Bug report
+description: Something doesn't work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before posting logs or screenshots, replace names, phone numbers, message text and chat IDs with placeholders, and crop out your shared secret and webhook URL.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Tick a group chat\n2. Turn dry run off\n3. ..."
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: VibeRelay version
+      description: Shown at the bottom of the Status card.
+      placeholder: "1.2"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, Android version and Viber version
+      placeholder: "Pixel 8, Android 15, Viber 29.8"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant activity log lines (redacted)
+      render: text

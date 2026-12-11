@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The VibeRelay mark without its tile, for the app bar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="40dp"
+    android:viewportWidth="46" android:viewportHeight="66">
+    <group android:translateX="-34" android:translateY="-18">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M38,26 L43,26 L43,82 L38,82 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M40.5,20.5 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+        <path android:fillColor="#FFF2B705" android:pathData="M43,28 L80,40 L43,52 Z" />
+        <path android:fillColor="#FFD7263D" android:pathData="M43,55 L68,63.5 L43,72 Z" />
+    </group>
+</vector>
